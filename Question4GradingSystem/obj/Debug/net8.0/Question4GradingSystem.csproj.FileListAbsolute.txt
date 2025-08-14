@@ -1,0 +1,15 @@
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\bin\Debug\net8.0\Question4GradingSystem.exe
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\bin\Debug\net8.0\Question4GradingSystem.deps.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\bin\Debug\net8.0\Question4GradingSystem.runtimeconfig.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\bin\Debug\net8.0\Question4GradingSystem.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\bin\Debug\net8.0\Question4GradingSystem.pdb
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\Question4GradingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\Question4GradingSystem.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\Question4GradingSystem.AssemblyInfo.cs
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\Question4GradingSystem.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\Question4GradingSystem.sourcelink.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\Question4GradingSystem.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\refint\Question4GradingSystem.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\Question4GradingSystem.pdb
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\Question4GradingSystem.genruntimeconfig.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question4GradingSystem\obj\Debug\net8.0\ref\Question4GradingSystem.dll

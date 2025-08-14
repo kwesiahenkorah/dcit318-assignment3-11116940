@@ -1,0 +1,15 @@
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\bin\Debug\net8.0\Question1FinanceApp.exe
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\bin\Debug\net8.0\Question1FinanceApp.deps.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\bin\Debug\net8.0\Question1FinanceApp.runtimeconfig.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\bin\Debug\net8.0\Question1FinanceApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\bin\Debug\net8.0\Question1FinanceApp.pdb
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\Question1FinanceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\Question1FinanceApp.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\Question1FinanceApp.AssemblyInfo.cs
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\Question1FinanceApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\Question1FinanceApp.sourcelink.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\Question1FinanceApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\refint\Question1FinanceApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\Question1FinanceApp.pdb
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\Question1FinanceApp.genruntimeconfig.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question1FinanceApp\obj\Debug\net8.0\ref\Question1FinanceApp.dll

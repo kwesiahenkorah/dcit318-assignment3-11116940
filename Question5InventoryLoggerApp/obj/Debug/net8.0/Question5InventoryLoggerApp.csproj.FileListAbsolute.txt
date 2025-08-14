@@ -1,0 +1,15 @@
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\Question5InventoryLoggerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\Question5InventoryLoggerApp.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\Question5InventoryLoggerApp.AssemblyInfo.cs
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\Question5InventoryLoggerApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\Question5InventoryLoggerApp.sourcelink.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\bin\Debug\net8.0\Question5InventoryLoggerApp.exe
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\bin\Debug\net8.0\Question5InventoryLoggerApp.deps.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\bin\Debug\net8.0\Question5InventoryLoggerApp.runtimeconfig.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\bin\Debug\net8.0\Question5InventoryLoggerApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\bin\Debug\net8.0\Question5InventoryLoggerApp.pdb
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\Question5InventoryLoggerApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\refint\Question5InventoryLoggerApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\Question5InventoryLoggerApp.pdb
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\Question5InventoryLoggerApp.genruntimeconfig.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question5InventoryLoggerApp\obj\Debug\net8.0\ref\Question5InventoryLoggerApp.dll

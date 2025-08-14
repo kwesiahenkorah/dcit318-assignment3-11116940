@@ -1,0 +1,6 @@
+
+101, Alice Smith, 84
+102, Kofi Mensah, 73
+103, Ama Boateng, 66
+104, John Doe, 58
+105, Jane Doe, 45

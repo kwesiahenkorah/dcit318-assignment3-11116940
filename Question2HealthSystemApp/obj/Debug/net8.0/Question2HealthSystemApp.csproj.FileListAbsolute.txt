@@ -1,0 +1,15 @@
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\bin\Debug\net8.0\Question2HealthSystemApp.exe
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\bin\Debug\net8.0\Question2HealthSystemApp.deps.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\bin\Debug\net8.0\Question2HealthSystemApp.runtimeconfig.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\bin\Debug\net8.0\Question2HealthSystemApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\bin\Debug\net8.0\Question2HealthSystemApp.pdb
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\Question2HealthSystemApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\Question2HealthSystemApp.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\Question2HealthSystemApp.AssemblyInfo.cs
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\Question2HealthSystemApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\Question2HealthSystemApp.sourcelink.json
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\Question2HealthSystemApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\refint\Question2HealthSystemApp.dll
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\Question2HealthSystemApp.pdb
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\Question2HealthSystemApp.genruntimeconfig.cache
+C:\Users\HP\Downloads\dcit318-assignment3-11117540\Question2HealthSystemApp\obj\Debug\net8.0\ref\Question2HealthSystemApp.dll
